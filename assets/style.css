@@ -89,8 +89,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);ba
 .center{text-align:center;margin-top:44px}
 
 /* about */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
-.about img{border-radius:var(--radius);aspect-ratio:4/5;object-fit:cover;width:100%}
+.about{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:center}
+.about img{border-radius:12px;width:300px;height:360px;object-fit:cover;box-shadow:0 1px 3px rgba(0,0,0,.1)}
 .about h2{margin:.6rem 0 1.2rem}
 .about p{color:var(--muted);margin-bottom:1rem}
 .about .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:1.8rem}
