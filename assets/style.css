@@ -64,8 +64,8 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);ba
 .card.featured p,.card.featured .foot small{color:#bdb7c2}
 .card.featured .foot{border-color:#3a373f}
 .card.featured .foot a{color:var(--gold-2)}
-.card .note{font-size:.85rem;font-style:italic;margin:0 0 .4rem}
-.card.featured .note{color:var(--gold-2)}
+.card p.note{font-size:.85rem;font-style:italic;margin:0 0 .4rem}
+.card.featured p.note{color:var(--gold-2)}
 
 .band{margin-top:40px;background:var(--ink);color:var(--white);border-radius:var(--radius);padding:44px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
 .band p{color:#c9c3cc;margin-top:.8rem}
